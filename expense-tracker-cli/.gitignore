@@ -1,0 +1,12 @@
+# Compiled program
+expense_tracker
+expense_tracker.exe
+*.o
+*.obj
+
+# Your personal data created while using the app
+expenses.csv
+
+# Editor files
+.vscode/
+.idea/
